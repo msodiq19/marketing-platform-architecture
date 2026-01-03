@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+*.lcov
+
+# Production
+build/
+dist/
+
+# Misc
+.DS_Store
+*.log
+*.swp
+*.swo
+*~
+
+# Environment variables (never commit these)
+.env
+.env.local
+.env.production.local
+.env.development.local
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+Thumbs.db
+
+# ========================================
+# PORTFOLIO INTERNAL FILES (DO NOT PUBLISH)
+# ========================================
+# These files are for your personal reference only
+# They contain meta-commentary and strategy that shouldn't be public
+
+SANITIZATION_GUIDE.md
+README_DEMO_TEMPLATE.md
+QUICK_REFERENCE.md
+BLOG_POST.md
+PUBLISHING_CHECKLIST.md
+
+# Keep these private - they're planning documents, not portfolio content
